@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "856572759721",
+    "project_id": "d203-all-series-drama-short",
+    "storage_bucket": "d203-all-series-drama-short.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:856572759721:android:00933269e076d0cdbe23b8",
+        "android_client_info": {
+          "package_name": "com.shortdrama.shortreel.alldrama"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCEhuFidlcrrm6p5urKoYf_kT5x_6Y9bb0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
